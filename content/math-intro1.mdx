@@ -80,231 +80,126 @@ practitioners (also known as *wasanka*) and mathematicians of today.
 We present them using modern notation on the Geogebra platform.
 
 
-<div
-  style={{
-    display: "flex",
-    alignItems: "flex-start", // Prevents shorter captions from stretching taller cards
-    overflowX: "auto",
-    gap: "1rem",
-    paddingBottom: "0.75rem",
-    marginTop: "2rem",
-    marginBottom: "2rem",
-    scrollSnapType: "x mandatory",
-    WebkitOverflowScrolling: "touch",
-  }}
->
-<figure
-  style={{
-     flexShrink: 0,
-      scrollSnapAlign: "start",
-      margin: 0,
-      width: "min-content", // Locks card & caption width to the image's width
-    }}
-  >
-  <a
-    href="https://www.geogebra.org/m/vp4rbsjk#material/vjfa57rc" target="_blank" rel="noopener noreferrer"
-    style={{
-      display: "flex",
-      flexDirection: "column",
-      textDecoration: "none",
-      color: "inherit",
-    }}
-  >
-      <img
-        src="https://sangaku-archive.com/iiif/3/1886_Chiba_Rakumanji_224.ptiff/3700,400,800,700/,200/0/default.jpg"
-        alt="Detail from Sangaku of Rakumanji Temple, Chiba, 1886"
+{(() => {
+  const geogebraBase = ["https://", "www.", "geogebra.org"].join("");
+  const sangakuBase = ["https://", "sangaku-archive.com"].join("");
+  const northwesternBase = ["https://", "iiif.dc.library", ".northwestern.edu"].join("");
+
+  const items = [
+    {
+      href: geogebraBase + "/m/vp4rbsjk#material/vjfa57rc",
+      src: sangakuBase + "/iiif/3/1886_Chiba_Rakumanji_224.ptiff/3650,400,856,700/,200/0/default.jpg",
+      alt: "Detail of sangaku of Rakumanji temple, Chiba, 1886",
+      caption: "Dealing with an ellipse (Rakumanji temple, 1886)",
+    },
+    {
+      href: geogebraBase + "/m/vp4rbsjk#material/rnudk8bc",
+      src: northwesternBase + "/iiif/3/afd09251-4e1e-4a79-a023-bebe05dceeb2/1000,1000,1222,1000/,200/0/default.jpg",
+      alt: "Detail of sangaku of Kazo City, Saitama Prefecture, 1881",
+      caption: "Trigonometry in wasan (Kazo City, Saitama Prefecture, 1881)",
+    },
+    {
+      href: geogebraBase + "/m/vp4rbsjk#material/kupmnmxe",
+      src: northwesternBase + "/iiif/3/3c3d146e-a3fb-408b-a681-e41a5ff6c784/1000,1000,1222,1000/,200/0/default.jpg",
+      alt: "Detail of sangaku of Myōjōrinji temple, 1865",
+      caption: "Optimization and circle inversion (Myōjōrinji temple, 1865)",
+    },
+    {
+      href: geogebraBase + "/m/vp4rbsjk#material/wqtt9ewp",
+      src: sangakuBase + "/iiif/3/saishishinsan-1_R0000020.ptiff/1750,950,1222,1000/,200/0/default.jpg",
+      alt: "Detail of written record (1774) describing sangaku at Gion Tennosha shrine, Kyoto",
+      caption: "Systems of equations (Gion shrine, 1749)",
+    },
+    {
+      href: geogebraBase + "/m/vp4rbsjk#material/fcbucdtz",
+      src: sangakuBase + "/iiif/3/1828_Nagano_Kitamuki_965.ptiff/1000,300,2200,1800/,200/0/default.jpg",
+      alt: "Detail of sangaku of Kitamuki Kannon temple, 1828",
+      caption: "Three dimensions and integral calculus (Kitamuki Kannon temple, 1828)",
+    },
+  ];
+
+  return (
+    <>
+      <style>{`
+        .sangaku-card-link {
+          display: block;
+          text-decoration: none;
+          color: inherit;
+          transition: transform 0.2s ease;
+        }
+        .sangaku-card-link img {
+          border: 1px solid rgba(0, 0, 0, 0.12);
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+          transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .sangaku-card-link:hover img,
+        .sangaku-card-link:focus-visible img {
+          transform: translateY(-3px);
+          border-color: rgba(0, 0, 0, 0.4);
+          box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
+        }
+        .sangaku-card-link:hover figcaption,
+        .sangaku-card-link:focus-visible figcaption {
+          color: #111;
+          text-decoration: underline;
+          text-underline-offset: 3px;
+        }
+      `}</style>
+
+      <div
         style={{
-          height: "100%",
-          width: "auto",
-          maxWidth: "none", // Prevents global CSS rules (like img { max-width: 100% }) from collapsing min-content to 0px
-          display: "block",
-          borderRadius: "6px",
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "flex-start",
+          gap: "1.5rem 1rem",
+          marginTop: "2rem",
+          marginBottom: "2rem",
         }}
-      />
-
-    <figcaption
-      style={{
-        marginTop: "0.5rem",
-        fontSize: "0.875rem",
-        lineHeight: "1.4",
-        color: "#444",
-      }}
-    >
-      Dealing with an ellipse (Rakumanji Temple, 1886)
-    </figcaption>
-  </a>
-</figure>
-
-<figure
-  style={{
-     flexShrink: 0,
-      scrollSnapAlign: "start",
-      margin: 0,
-      width: "min-content", // Locks card & caption width to the image's width
-    }}
-  >
-  <a
-    href="https://www.geogebra.org/m/vp4rbsjk#material/rnudk8bc" target="_blank" rel="noopener noreferrer"
-    style={{
-      display: "flex",
-      flexDirection: "column",
-      textDecoration: "none",
-      color: "inherit",
-    }}
-  >
-      <img
-        src="https://iiif.dc.library.northwestern.edu/iiif/3/afd09251-4e1e-4a79-a023-bebe05dceeb2/full/,200/0/default.jpg"
-        alt="Detail from Sangaku of Rakumanji Temple, Chiba, 1886"
-        style={{
-          height: "100%",
-          width: "auto",
-          maxWidth: "none", // Prevents global CSS rules (like img { max-width: 100% }) from collapsing min-content to 0px
-          display: "block",
-          borderRadius: "6px",
-        }}
-      />
-
-    <figcaption
-      style={{
-        marginTop: "0.5rem",
-        fontSize: "0.875rem",
-        lineHeight: "1.4",
-        color: "#444",
-      }}
-    >
-      Trigonometry in wasan (Kazo City, Saitama Prefecture, 1881)
-    </figcaption>
-  </a>
-</figure>
+      >
+        {items.map((item, idx) => (
+          <figure
+            key={idx}
+            style={{
+              margin: 0,
+              display: "table",
+              width: "1px",
+            }}
+          >
+            <a
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="sangaku-card-link"
+            >
+              <img
+                src={item.src}
+                alt={item.alt}
+                style={{
+                  height: "200px",
+                  width: "auto",
+                  maxWidth: "none",
+                  display: "block",
+                  borderRadius: "6px",
+                }}
+              />
+              <figcaption
+                style={{
+                  marginTop: "0.5rem",
+                  fontSize: "0.875rem",
+                  lineHeight: "1.4",
+                  color: "#444",
+                }}
+              >
+                {item.caption}
+              </figcaption>
+            </a>
+          </figure>
+        ))}
+      </div>
+    </>
+  );
+})()}
 
 
-<figure
-  style={{
-     flexShrink: 0,
-      scrollSnapAlign: "start",
-      margin: 0,
-      width: "min-content", // Locks card & caption width to the image's width
-    }}
-  >
-  <a
-    href="https://www.geogebra.org/m/vp4rbsjk#material/kupmnmxe" target="_blank" rel="noopener noreferrer" 
-    style={{
-      display: "flex",
-      flexDirection: "column",
-      textDecoration: "none",
-      color: "inherit",
-    }}
-  >
-      <img
-        src="https://iiif.dc.library.northwestern.edu/iiif/3/3c3d146e-a3fb-408b-a681-e41a5ff6c784/full/,200/0/default.jpg"
-        alt="Detail from Sangaku of Rakumanji Temple, Chiba, 1886"
-        style={{
-          height: "100%",
-          width: "auto",
-          maxWidth: "none", // Prevents global CSS rules (like img { max-width: 100% }) from collapsing min-content to 0px
-          display: "block",
-          borderRadius: "6px",
-        }}
-      />
-
-    <figcaption
-      style={{
-        marginTop: "0.5rem",
-        fontSize: "0.875rem",
-        lineHeight: "1.4",
-        color: "#444",
-      }}
-    >
-      Optimization and circle inversion (Myojyorinji Temple, 1865)
-    </figcaption>
-  </a>
-</figure>
-
-
-<figure
-  style={{
-     flexShrink: 0,
-      scrollSnapAlign: "start",
-      margin: 0,
-      width: "min-content", // Locks card & caption width to the image's width
-    }}
-  >
-  <a
-    href="https://www.geogebra.org/m/vp4rbsjk#material/wqtt9ewp" target="_blank" rel="noopener noreferrer"
-    style={{
-      display: "flex",
-      flexDirection: "column",
-      textDecoration: "none",
-      color: "inherit",
-    }}
-  >
-      <img
-        src="https://sangaku-archive.com/iiif/3/saishishinsan-1_R0000020.ptiff/1700,950,1300,1000/,200/0/default.jpg"
-        alt="Detail from Sangaku of Rakumanji Temple, Chiba, 1886"
-        style={{
-          height: "100%",
-          width: "auto",
-          maxWidth: "none", // Prevents global CSS rules (like img { max-width: 100% }) from collapsing min-content to 0px
-          display: "block",
-          borderRadius: "6px",
-        }}
-      />
-
-    <figcaption
-      style={{
-        marginTop: "0.5rem",
-        fontSize: "0.875rem",
-        lineHeight: "1.4",
-        color: "#444",
-      }}
-    >
-      Systems of equations (Gion Shrine, 1749)
-    </figcaption>
-  </a>
-</figure>
-
-
-<figure
-  style={{
-     flexShrink: 0,
-      scrollSnapAlign: "start",
-      margin: 0,
-      width: "min-content", // Locks card & caption width to the image's width
-    }}
-  >
-  <a
-    href="https://www.geogebra.org/m/vp4rbsjk#material/fcbucdtz" target="_blank" rel="noopener noreferrer" 
-    style={{
-      display: "flex",
-      flexDirection: "column",
-      textDecoration: "none",
-      color: "inherit",
-    }}
-  >
-      <img
-        src="https://sangaku-archive.com/iiif/3/1828_Nagano_Kitamuki_965.ptiff/1000,300,2200,1800/,200/0/default.jpg"
-        alt="Detail from Sangaku of Rakumanji Temple, Chiba, 1886"
-        style={{
-          height: "100%",
-          width: "auto",
-          maxWidth: "none", // Prevents global CSS rules (like img { max-width: 100% }) from collapsing min-content to 0px
-          display: "block",
-          borderRadius: "6px",
-        }}
-      />
-
-    <figcaption
-      style={{
-        marginTop: "0.5rem",
-        fontSize: "0.875rem",
-        lineHeight: "1.4",
-        color: "#444",
-      }}
-    >
-      Three dimensions and integral calculus (Kitamuki Kannon, 1828)
-    </figcaption>
-  </a>
-</figure>
-</div>
 
 </Container>
